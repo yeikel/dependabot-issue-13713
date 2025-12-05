@@ -953,22 +953,6 @@
           <artifactId>asciidoctor-maven-plugin</artifactId>
           <version>${version.asciidoctor.plugin}</version>
         </plugin>
-        <plugin>
-          <groupId>org.wildfly.glow</groupId>
-          <artifactId>wildfly-glow-arquillian-plugin</artifactId>
-          <version>${version.org.wildfly.glow}</version>
-        </plugin>
-        <plugin>
-          <groupId>org.wildfly</groupId>
-          <artifactId>wildfly-channel-maven-plugin</artifactId>
-          <version>${version.org.wildfly.wildfly-channel-plugin}</version>
-          <configuration>
-            <doNotDowngrade>true</doNotDowngrade>
-            <ignoreStreams>org.apache.maven:*,org.apache.maven.resolver:*,org.codehaus.plexus:*</ignoreStreams>
-            <injectRepositories>false</injectRepositories>
-            <ignorePropertiesPrefixedWith>legacy.</ignorePropertiesPrefixedWith>
-          </configuration>
-        </plugin>
       </plugins>
     </pluginManagement>
 
