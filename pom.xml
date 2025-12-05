@@ -640,41 +640,6 @@
         <type>pom</type>
       </dependency>
 
-      <dependency>
-        <groupId>${full.maven.groupId}</groupId>
-        <artifactId>wildfly-feature-pack-galleon-local</artifactId>
-        <version>${full.maven.version}</version>
-        <type>pom</type>
-      </dependency>
-
-      <dependency>
-        <groupId>${full.maven.groupId}</groupId>
-        <artifactId>wildfly-feature-pack-galleon-shared</artifactId>
-        <version>${full.maven.version}</version>
-        <type>pom</type>
-      </dependency>
-
-      <dependency>
-        <groupId>${full.maven.groupId}</groupId>
-        <artifactId>wildfly-legacy-expansion-bom</artifactId>
-        <version>${full.maven.version}</version>
-        <type>pom</type>
-      </dependency>
-
-      <dependency>
-        <groupId>${full.maven.groupId}</groupId>
-        <artifactId>wildfly-release</artifactId>
-        <version>${full.maven.version}</version>
-        <type>pom</type>
-      </dependency>
-
-      <dependency>
-        <groupId>${full.maven.groupId}</groupId>
-        <artifactId>wildfly-standard-test-expansion-bom</artifactId>
-        <version>${full.maven.version}</version>
-        <type>pom</type>
-      </dependency>
-
     </dependencies>
 
   </dependencyManagement>
