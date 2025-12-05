@@ -577,68 +577,6 @@
         <type>zip</type>
       </dependency>
 
-      <dependency>
-        <groupId>${ee.maven.groupId}</groupId>
-        <artifactId>wildfly-preview-feature-pack-galleon-local</artifactId>
-        <version>${ee.maven.version}</version>
-        <type>pom</type>
-      </dependency>
-
-      <dependency>
-        <groupId>${ee.maven.groupId}</groupId>
-        <artifactId>wildfly-preview-feature-pack-galleon-local</artifactId>
-        <version>${ee.maven.version}</version>
-        <type>zip</type>
-      </dependency>
-
-      <dependency>
-        <groupId>${ee.maven.groupId}</groupId>
-        <artifactId>wildfly-preview-test-bom</artifactId>
-        <version>${ee.maven.version}</version>
-        <type>pom</type>
-      </dependency>
-
-      <dependency>
-        <groupId>${ee.maven.groupId}</groupId>
-        <artifactId>wildfly-preview-test-expansion-bom</artifactId>
-        <version>${ee.maven.version}</version>
-        <type>pom</type>
-      </dependency>
-
-      <dependency>
-        <groupId>${ee.maven.groupId}</groupId>
-        <artifactId>wildfly-standard-ee-bom</artifactId>
-        <version>${ee.maven.version}</version>
-        <type>pom</type>
-      </dependency>
-
-      <dependency>
-        <groupId>${full.maven.groupId}</groupId>
-        <artifactId>wildfly-standard-expansion-bom</artifactId>
-        <version>${full.maven.version}</version>
-        <type>pom</type>
-      </dependency>
-
-      <dependency>
-        <groupId>${ee.maven.groupId}</groupId>
-        <artifactId>wildfly-standard-test-bom</artifactId>
-        <version>${ee.maven.version}</version>
-        <type>pom</type>
-      </dependency>
-
-      <dependency>
-        <groupId>${full.maven.groupId}</groupId>
-        <artifactId>wildfly-build</artifactId>
-        <version>${full.maven.version}</version>
-        <type>pom</type>
-      </dependency>
-
-      <dependency>
-        <groupId>${full.maven.groupId}</groupId>
-        <artifactId>wildfly-dist</artifactId>
-        <version>${full.maven.version}</version>
-        <type>pom</type>
-      </dependency>
 
     </dependencies>
 
