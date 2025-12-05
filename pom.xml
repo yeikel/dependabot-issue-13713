@@ -792,24 +792,6 @@
         </exclusions>
       </dependency>
 
-      <dependency>
-        <groupId>org.wildfly.galleon-plugins</groupId>
-        <artifactId>wildfly-galleon-plugins</artifactId>
-        <version>${version.org.wildfly.galleon-plugins}</version>
-        <exclusions>
-          <exclusion>
-            <groupId>org.jboss.galleon</groupId>
-            <artifactId>*</artifactId>
-          </exclusion>
-        </exclusions>
-      </dependency>
-      <dependency>
-        <groupId>org.keycloak</groupId>
-        <artifactId>keycloak-services</artifactId>
-        <version>${version.org.keycloak}</version>
-        <scope>test</scope>
-      </dependency>
-
     </dependencies>
 
   </dependencyManagement>
