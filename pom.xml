@@ -554,8 +554,5 @@
   </dependencyManagement>
 
   <build>
-    <pluginManagement>
-    </pluginManagement>
-
   </build>
 </project>
