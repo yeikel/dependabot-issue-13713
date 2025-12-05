@@ -17,7 +17,7 @@
     <dependencies>
 
       <dependency>
-        <groupId>org.reproducer.channels</groupId>
+        <groupId>${channels.maven.groupId}</groupId>
         <artifactId>wildfly-preview</artifactId>
         <version>19.0.0.Final</version>
       </dependency>
