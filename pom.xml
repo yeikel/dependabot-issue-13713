@@ -542,13 +542,6 @@
     <dependencies>
 
       <dependency>
-        <groupId>${ee.maven.groupId}</groupId>
-        <artifactId>wildfly-preview-build</artifactId>
-        <version>${ee.maven.version}</version>
-        <type>pom</type>
-      </dependency>
-
-      <dependency>
         <groupId>${channels.maven.groupId}</groupId>
         <artifactId>wildfly-preview</artifactId>
         <version>${ee.maven.version}</version>
