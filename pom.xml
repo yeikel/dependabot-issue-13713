@@ -861,92 +861,9 @@
     <pluginManagement>
       <plugins>
         <plugin>
-          <groupId>org.apache.maven.plugins</groupId>
-          <artifactId>maven-jar-plugin</artifactId>
-          <version>${version.jar.plugin}</version>
-          <configuration>
-            <archive>
-              <manifestEntries>
-                <Scm-Url>${jboss.as.scm.url}</Scm-Url>
-                <JBossAS-Release-Version>${project.version}</JBossAS-Release-Version>
-                <JBossAS-Release-Codename>${jboss.as.release.codename}</JBossAS-Release-Codename>
-              </manifestEntries>
-            </archive>
-            <!-- Do not package the generated logging properties as the generated binaries will be packaged -->
-            <!-- These files are not required at runtime -->
-            <excludes>
-              <exclude>**/*.i18n.properties</exclude>
-              <exclude>**/*.i18n_*.properties</exclude>
-            </excludes>
-          </configuration>
-        </plugin>
-        <plugin>
-          <groupId>org.apache.maven.plugins</groupId>
-          <artifactId>maven-surefire-plugin</artifactId>
-          <version>${version.surefire.plugin}</version>
-          <configuration>
-            <redirectTestOutputToFile>${maven.test.redirectTestOutputToFile}</redirectTestOutputToFile>
-            <enableAssertions>true</enableAssertions>
-            <systemPropertyVariables>
-              <org.jboss.model.test.cache.root>${org.jboss.model.test.cache.root}</org.jboss.model.test.cache.root>
-              <org.jboss.model.test.classpath.cache>${org.jboss.model.test.classpath.cache}</org.jboss.model.test.classpath.cache>
-              <org.jboss.model.test.cache.strict>true</org.jboss.model.test.cache.strict>
-              <!--<org.jboss.model.test.maven.repository.urls>${org.jboss.model.test.maven.repository.urls}</org.jboss.model.test.maven.repository.urls>-->
-              <java.util.logging.manager>org.jboss.logmanager.LogManager</java.util.logging.manager>
-              <jdk.xml.enableTemplatesImplDeserialization>true</jdk.xml.enableTemplatesImplDeserialization>
-            </systemPropertyVariables>
-            <argLine>${surefire.system.args}</argLine>
-          </configuration>
-        </plugin>
-        <plugin>
-          <groupId>org.apache.maven.plugins</groupId>
-          <artifactId>maven-javadoc-plugin</artifactId>
-          <configuration>
-            <doclint>none</doclint>
-          </configuration>
-        </plugin>
-        <plugin>
-          <groupId>org.codehaus.mojo</groupId>
-          <artifactId>xml-maven-plugin</artifactId>
-          <version>${version.xml.plugin}</version>
-        </plugin>
-        <plugin>
-          <groupId>org.wildfly.galleon-plugins</groupId>
-          <artifactId>wildfly-galleon-maven-plugin</artifactId>
-          <version>${version.org.wildfly.galleon-plugins}</version>
-          <dependencies>
-            <!-- feature-spec-gen uses wildfly-embedded to generate the feature specs, hence the designated wildfly-embedded version must match the pack one -->
-            <dependency>
-              <groupId>org.wildfly.core</groupId>
-              <artifactId>wildfly-embedded</artifactId>
-              <version>${version.org.wildfly.core}</version>
-            </dependency>
-            <!-- If you add a dependency on wildfly-embedded you need to bring your own transitives -->
-            <dependency>
-              <groupId>org.wildfly.common</groupId>
-              <artifactId>wildfly-common</artifactId>
-              <version>${version.org.wildfly.common}</version>
-            </dependency>
-          </dependencies>
-        </plugin>
-        <plugin>
-          <groupId>org.wildfly.unstable.api.annotation</groupId>
-          <artifactId>unstable-api-annotation-classpath-indexer-plugin</artifactId>
-          <version>${version.org.wildfly.unstable.annotation.api}</version>
-          <executions>
-            <execution>
-              <id>scan-experimental-annotations</id>
-              <phase>compile</phase>
-              <goals>
-                <goal>index-unstable-api-annotations</goal>
-              </goals>
-            </execution>
-          </executions>
-        </plugin>
-        <plugin>
-          <groupId>org.wildfly.maven.plugins</groupId>
-          <artifactId>licenses-plugin</artifactId>
-          <version>${version.org.wildfly.licenses.plugin}</version>
+          <groupId>org.wildfly.glow</groupId>
+          <artifactId>wildfly-glow-arquillian-plugin</artifactId>
+          <version>${version.org.wildfly.glow}</version>
         </plugin>
       </plugins>
     </pluginManagement>
