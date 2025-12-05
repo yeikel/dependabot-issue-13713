@@ -24,18 +24,6 @@
     ],
     "dependency-groups": [],
     "dependency-group-to-refresh": null,
-    "existing-pull-requests": [
-      {
-        "pr-number": 1,
-        "dependencies": [
-          {
-            "dependency-name": "org.wildfly.glow:wildfly-glow-arquillian-plugin",
-            "dependency-version": "1.5.2.Final",
-            "directory": "/"
-          }
-        ]
-      }
-    ],
     "existing-group-pull-requests": [],
     "experiments": {
       "record-ecosystem-versions": true,
@@ -65,53 +53,6 @@
       "deprecate-squash-merge-command": true,
       "nuget-use-single-restore": true
     },
-    "ignore-conditions": [
-      {
-        "dependency-name": "*",
-        "version-requirement": null,
-        "update-types": [
-          "version-update:semver-major",
-          "version-update:semver-minor"
-        ],
-        "source": ".github/dependabot.yml",
-        "updated-at": "2025-12-05T20:49:23.000Z"
-      },
-      {
-        "dependency-name": "com.carrotsearch:hppc",
-        "version-requirement": ">= 0",
-        "update-types": null,
-        "source": ".github/dependabot.yml",
-        "updated-at": "2025-12-05T20:49:23.000Z"
-      },
-      {
-        "dependency-name": "org.apache.avro:avro",
-        "version-requirement": ">= 0",
-        "update-types": null,
-        "source": ".github/dependabot.yml",
-        "updated-at": "2025-12-05T20:49:23.000Z"
-      },
-      {
-        "dependency-name": "org.apache.lucene:*",
-        "version-requirement": ">= 0",
-        "update-types": null,
-        "source": ".github/dependabot.yml",
-        "updated-at": "2025-12-05T20:49:23.000Z"
-      },
-      {
-        "dependency-name": "org.elasticsearch.client:*",
-        "version-requirement": ">= 0",
-        "update-types": null,
-        "source": ".github/dependabot.yml",
-        "updated-at": "2025-12-05T20:49:23.000Z"
-      },
-      {
-        "dependency-name": "org.wildfly.clustering:*",
-        "version-requirement": ">= 0",
-        "update-types": null,
-        "source": ".github/dependabot.yml",
-        "updated-at": "2025-12-05T20:49:23.000Z"
-      }
-    ],
     "lockfile-only": false,
     "max-updater-run-time": 2700,
     "package-manager": "maven",
