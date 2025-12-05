@@ -546,7 +546,6 @@
         <artifactId>wildfly-preview</artifactId>
         <version>${ee.maven.version}</version>
         <type>yaml</type>
-        <classifier>manifest</classifier>
       </dependency>
 
     </dependencies>
