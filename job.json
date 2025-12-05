@@ -1,6 +1,6 @@
 {
   "job": {
-    "command": "recreate",
+    "command": "update",
     "allowed-updates": [
       {
         "dependency-type": "direct",
