@@ -19,7 +19,7 @@
       <dependency>
         <groupId>${channels.maven.groupId}</groupId>
         <artifactId>wildfly-preview</artifactId>
-        <version>${ee.maven.version}</version>
+        <version>1.0</version>
       </dependency>
 
     </dependencies>
