@@ -774,24 +774,6 @@
         <type>pom</type>
       </dependency>
 
-      <dependency>
-        <groupId>org.wildfly.checkstyle</groupId>
-        <artifactId>wildfly-checkstyle-config</artifactId>
-        <version>${version.org.wildfly.checkstyle-config}</version>
-      </dependency>
-
-      <dependency>
-        <groupId>org.wildfly.galleon-plugins</groupId>
-        <artifactId>wildfly-config-gen</artifactId>
-        <version>${version.org.wildfly.galleon-plugins}</version>
-        <exclusions>
-          <exclusion>
-            <groupId>*</groupId>
-            <artifactId>*</artifactId>
-          </exclusion>
-        </exclusions>
-      </dependency>
-
     </dependencies>
 
   </dependencyManagement>
