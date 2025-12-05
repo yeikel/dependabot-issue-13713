@@ -1346,26 +1346,5 @@
       </plugins>
     </pluginManagement>
 
-    <plugins>
-      <plugin>
-        <groupId>org.apache.maven.plugins</groupId>
-        <artifactId>maven-checkstyle-plugin</artifactId>
-      </plugin>
-      <plugin>
-        <groupId>org.apache.maven.plugins</groupId>
-        <artifactId>maven-surefire-plugin</artifactId>
-        <executions>
-          <execution>
-            <!-- Surefire runs a 'default-test' execution by default.
-                 Configure it here to use a property to set the phase for that execution.
-                 Default value of the property is the normal 'test' phase
-                 (see 'properties' declarations in this pom.)
-                 Profiles can set the property to 'none' to disable this execution -->
-            <id>default-test</id>
-            <phase>${surefire.default-test.phase}</phase>
-          </execution>
-        </executions>
-      </plugin>
-    </plugins>
   </build>
 </project>
