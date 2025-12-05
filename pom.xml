@@ -7,8 +7,6 @@
   <artifactId>test</artifactId>
   <version>1.0.0-SNAPSHOT</version>
 
-  <packaging>pom</packaging>
-
   <properties>
     <channels.maven.groupId>${project.groupId}.channels</channels.maven.groupId>
   </properties>
