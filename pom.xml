@@ -556,13 +556,6 @@
         <classifier>manifest</classifier>
       </dependency>
 
-      <dependency>
-        <groupId>${ee.maven.groupId}</groupId>
-        <artifactId>wildfly-preview-dist</artifactId>
-        <version>${ee.maven.version}</version>
-        <type>pom</type>
-      </dependency>
-
     </dependencies>
 
   </dependencyManagement>
