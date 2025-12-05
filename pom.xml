@@ -549,20 +549,6 @@
       </dependency>
 
       <dependency>
-        <groupId>${full.maven.groupId}</groupId>
-        <artifactId>wildfly-common-expansion-dependency-management</artifactId>
-        <version>${full.maven.version}</version>
-        <type>pom</type>
-      </dependency>
-
-      <dependency>
-        <groupId>${ee.maven.groupId}</groupId>
-        <artifactId>wildfly-ee-dist</artifactId>
-        <version>${ee.maven.version}</version>
-        <type>pom</type>
-      </dependency>
-
-      <dependency>
         <groupId>${ee.maven.groupId}</groupId>
         <artifactId>wildfly-ee-feature-pack-galleon-local</artifactId>
         <version>${ee.maven.version}</version>
