@@ -563,21 +563,6 @@
         <type>pom</type>
       </dependency>
 
-      <dependency>
-        <groupId>${ee.maven.groupId}</groupId>
-        <artifactId>wildfly-preview-ee-bom</artifactId>
-        <version>${ee.maven.version}</version>
-        <type>pom</type>
-      </dependency>
-
-      <dependency>
-        <groupId>${ee.maven.groupId}</groupId>
-        <artifactId>wildfly-preview-feature-pack</artifactId>
-        <version>${ee.maven.version}</version>
-        <type>zip</type>
-      </dependency>
-
-
     </dependencies>
 
   </dependencyManagement>
