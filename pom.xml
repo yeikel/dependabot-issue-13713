@@ -543,14 +543,29 @@
 
       <dependency>
         <groupId>${ee.maven.groupId}</groupId>
-        <artifactId>wildfly-preview-expansion-bom</artifactId>
+        <artifactId>wildfly-preview-build</artifactId>
+        <version>${ee.maven.version}</version>
+        <type>pom</type>
+      </dependency>
+
+      <dependency>
+        <groupId>${channels.maven.groupId}</groupId>
+        <artifactId>wildfly-preview</artifactId>
+        <version>${ee.maven.version}</version>
+        <type>yaml</type>
+        <classifier>manifest</classifier>
+      </dependency>
+
+      <dependency>
+        <groupId>${ee.maven.groupId}</groupId>
+        <artifactId>wildfly-preview-dist</artifactId>
         <version>${ee.maven.version}</version>
         <type>pom</type>
       </dependency>
 
       <dependency>
         <groupId>${ee.maven.groupId}</groupId>
-        <artifactId>wildfly-preview-feature-pack</artifactId>
+        <artifactId>wildfly-preview-ee-bom</artifactId>
         <version>${ee.maven.version}</version>
         <type>pom</type>
       </dependency>
