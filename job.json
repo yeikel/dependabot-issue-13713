@@ -1,0 +1,141 @@
+{
+  "job": {
+    "command": "recreate",
+    "allowed-updates": [
+      {
+        "dependency-type": "direct",
+        "update-type": "all"
+      }
+    ],
+    "commit-message-options": {
+      "prefix": null,
+      "prefix-development": null,
+      "include-scope": null
+    },
+    "credentials-metadata": [
+      {
+        "type": "git_source",
+        "host": "github.com"
+      }
+    ],
+    "debug": null,
+    "dependencies": [
+      "org.wildfly.glow:wildfly-glow-arquillian-plugin"
+    ],
+    "dependency-groups": [],
+    "dependency-group-to-refresh": null,
+    "existing-pull-requests": [
+      {
+        "pr-number": 1,
+        "dependencies": [
+          {
+            "dependency-name": "org.wildfly.glow:wildfly-glow-arquillian-plugin",
+            "dependency-version": "1.5.2.Final",
+            "directory": "/"
+          }
+        ]
+      }
+    ],
+    "existing-group-pull-requests": [],
+    "experiments": {
+      "record-ecosystem-versions": true,
+      "record-update-job-unknown-error": true,
+      "proxy-cached": true,
+      "dependency-change-validation": true,
+      "enable-file-parser-python-local": true,
+      "npm-fallback-version-above-v6": true,
+      "enable-record-ecosystem-meta": true,
+      "enable-corepack-for-npm-and-yarn": true,
+      "enable-private-registry-for-corepack": true,
+      "enable-shared-helpers-command-timeout": true,
+      "enable-dependabot-setting-up-cronjob": true,
+      "enable-engine-version-detection": true,
+      "avoid-duplicate-updates-package-json": true,
+      "allow-refresh-for-existing-pr-dependencies": true,
+      "allow-refresh-group-with-all-dependencies": true,
+      "exclude-local-composer-packages": true,
+      "enable-enhanced-error-details-for-updater": true,
+      "gradle-lockfile-updater": true,
+      "enable-exclude-paths-subdirectory-manifest-files": true,
+      "group-membership-enforcement": true,
+      "deprecate-close-command": true,
+      "deprecate-reopen-command": true,
+      "deprecate-merge-command": true,
+      "deprecate-cancel-merge-command": true,
+      "deprecate-squash-merge-command": true,
+      "nuget-use-single-restore": true
+    },
+    "ignore-conditions": [
+      {
+        "dependency-name": "*",
+        "version-requirement": null,
+        "update-types": [
+          "version-update:semver-major",
+          "version-update:semver-minor"
+        ],
+        "source": ".github/dependabot.yml",
+        "updated-at": "2025-12-05T20:49:23.000Z"
+      },
+      {
+        "dependency-name": "com.carrotsearch:hppc",
+        "version-requirement": ">= 0",
+        "update-types": null,
+        "source": ".github/dependabot.yml",
+        "updated-at": "2025-12-05T20:49:23.000Z"
+      },
+      {
+        "dependency-name": "org.apache.avro:avro",
+        "version-requirement": ">= 0",
+        "update-types": null,
+        "source": ".github/dependabot.yml",
+        "updated-at": "2025-12-05T20:49:23.000Z"
+      },
+      {
+        "dependency-name": "org.apache.lucene:*",
+        "version-requirement": ">= 0",
+        "update-types": null,
+        "source": ".github/dependabot.yml",
+        "updated-at": "2025-12-05T20:49:23.000Z"
+      },
+      {
+        "dependency-name": "org.elasticsearch.client:*",
+        "version-requirement": ">= 0",
+        "update-types": null,
+        "source": ".github/dependabot.yml",
+        "updated-at": "2025-12-05T20:49:23.000Z"
+      },
+      {
+        "dependency-name": "org.wildfly.clustering:*",
+        "version-requirement": ">= 0",
+        "update-types": null,
+        "source": ".github/dependabot.yml",
+        "updated-at": "2025-12-05T20:49:23.000Z"
+      }
+    ],
+    "lockfile-only": false,
+    "max-updater-run-time": 2700,
+    "package-manager": "maven",
+    "proxy-log-response-body-on-auth-failure": true,
+    "requirements-update-strategy": null,
+    "reject-external-code": false,
+    "security-advisories": [],
+    "security-updates-only": false,
+    "source": {
+      "provider": "github",
+      "repo": "yeikel/dependabot-issue-13713",
+      "branch": "main",
+      "api-endpoint": "https://api.github.com/",
+      "hostname": "github.com",
+      "directories": [
+        "/"
+      ]
+    },
+    "updating-a-pull-request": true,
+    "update-subdependencies": false,
+    "vendor-dependencies": false,
+    "enable-beta-ecosystems": false,
+    "repo-private": true,
+    "multi-ecosystem-update": false,
+    "exclude-paths": null
+  }
+}
