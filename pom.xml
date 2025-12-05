@@ -8,7 +8,7 @@
   <version>1.0.0-SNAPSHOT</version>
 
   <properties>
-    <channels.maven.groupId>org.reproducer.channels</channels.maven.groupId>
+    <channels.maven.groupId>${project.groupId}.channels</channels.maven.groupId>
   </properties>
 
   <dependencyManagement>
