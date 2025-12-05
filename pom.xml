@@ -949,11 +949,6 @@
           <version>${version.org.wildfly.licenses.plugin}</version>
         </plugin>
         <plugin>
-          <groupId>org.asciidoctor</groupId>
-          <artifactId>asciidoctor-maven-plugin</artifactId>
-          <version>${version.asciidoctor.plugin}</version>
-        </plugin>
-        <plugin>
           <groupId>org.wildfly.glow</groupId>
           <artifactId>wildfly-glow-arquillian-plugin</artifactId>
           <version>${version.org.wildfly.glow}</version>
