@@ -948,11 +948,6 @@
           <artifactId>licenses-plugin</artifactId>
           <version>${version.org.wildfly.licenses.plugin}</version>
         </plugin>
-        <plugin>
-          <groupId>org.wildfly.glow</groupId>
-          <artifactId>wildfly-glow-arquillian-plugin</artifactId>
-          <version>${version.org.wildfly.glow}</version>
-        </plugin>
       </plugins>
     </pluginManagement>
 
