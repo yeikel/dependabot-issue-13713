@@ -541,25 +541,6 @@
   <dependencyManagement>
     <dependencies>
 
-      <!-- Import the core parent to get all the managed dependencies from core -->
-      <dependency>
-        <groupId>org.wildfly.core</groupId>
-        <artifactId>wildfly-core-parent</artifactId>
-        <version>${version.org.wildfly.core}</version>
-        <type>pom</type>
-        <scope>import</scope>
-      </dependency>
-
-      <!-- Keep sorted -->
-
-      <dependency>
-        <groupId>${channels.maven.groupId}</groupId>
-        <artifactId>wildfly</artifactId>
-        <version>${full.maven.version}</version>
-        <type>yaml</type>
-        <classifier>manifest</classifier>
-      </dependency>
-
       <dependency>
         <groupId>${ee.maven.groupId}</groupId>
         <artifactId>wildfly-common-ee-dependency-management</artifactId>
