@@ -10,7 +10,7 @@
   <packaging>pom</packaging>
 
   <properties>
-    <channels.maven.groupId>org.reproducer.channels</channels.maven.groupId>
+    <channels.maven.groupId>${project.groupId}.channels</channels.maven.groupId>
   </properties>
 
   <dependencyManagement>
