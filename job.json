@@ -1,19 +1,17 @@
 {
   "job": {
     "command": "update",
-    "allowed-updates": [
-      {
-        "dependency-type": "direct",
-        "update-type": "all"
-      }
-    ],
     "credentials-metadata": [
       {
         "type": "git_source",
         "host": "github.com"
       }
     ],
-    "debug": true,
+    "debug": null,
+    "experiments": {
+      "proxy-cached": true,
+      "enable-enhanced-error-details-for-updater": true
+    },
     "package-manager": "maven",
     "proxy-log-response-body-on-auth-failure": true,
     "source": {
@@ -25,13 +23,6 @@
       "directories": [
         "/"
       ]
-    },
-    "updating-a-pull-request": true,
-    "update-subdependencies": false,
-    "vendor-dependencies": false,
-    "enable-beta-ecosystems": false,
-    "repo-private": true,
-    "multi-ecosystem-update": false,
-    "exclude-paths": null
+    }
   }
 }
