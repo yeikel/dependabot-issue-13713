@@ -557,21 +557,6 @@
 
       <dependency>
         <groupId>${ee.maven.groupId}</groupId>
-        <artifactId>wildfly-ee-build</artifactId>
-        <version>${ee.maven.version}</version>
-        <type>pom</type>
-      </dependency>
-
-      <dependency>
-        <groupId>${channels.maven.groupId}</groupId>
-        <artifactId>wildfly-ee</artifactId>
-        <version>${ee.maven.version}</version>
-        <type>yaml</type>
-        <classifier>manifest</classifier>
-      </dependency>
-
-      <dependency>
-        <groupId>${ee.maven.groupId}</groupId>
         <artifactId>wildfly-ee-dist</artifactId>
         <version>${ee.maven.version}</version>
         <type>pom</type>
