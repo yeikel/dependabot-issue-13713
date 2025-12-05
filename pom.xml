@@ -548,9 +548,5 @@
       </dependency>
 
     </dependencies>
-
   </dependencyManagement>
-
-  <build>
-  </build>
 </project>
