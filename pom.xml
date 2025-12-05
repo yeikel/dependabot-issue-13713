@@ -843,16 +843,6 @@
         <scope>test</scope>
       </dependency>
 
-      <dependency>
-        <groupId>org.jboss.universe</groupId>
-        <artifactId>community-universe</artifactId>
-        <version>${version.org.jboss.universe.community}</version>
-      </dependency>
-      <dependency>
-        <groupId>org.jboss.universe.producer</groupId>
-        <artifactId>wildfly-producers</artifactId>
-        <version>${version.org.jboss.universe.producer.wildfly}</version>
-      </dependency>
     </dependencies>
 
   </dependencyManagement>
