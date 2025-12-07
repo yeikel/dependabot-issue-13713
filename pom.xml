@@ -8,17 +8,17 @@
   <version>1.0.0-SNAPSHOT</version>
 
   <properties>
-    <channels.maven.groupId>${project.groupId}.channels</channels.maven.groupId>
+    <grpc.groupId>io.grpc</grpc.groupId>
   </properties>
 
   <dependencyManagement>
     <dependencies>
 
-      <dependency>
-        <groupId>${channels.maven.groupId}</groupId>
-        <artifactId>wildfly-preview</artifactId>
-        <version>19.0.0.Final</version>
-      </dependency>
+        <dependency>
+            <groupId>io.grpc</groupId>
+            <artifactId>grpc-netty</artifactId>
+            <version>1.77.0</version>
+        </dependency>
 
     </dependencies>
   </dependencyManagement>
