@@ -1,0 +1,12 @@
+name: Dependabot Watcher
+on: [push]
+jobs:
+  trigger-on-dependabot-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dump GitHub Context
+        env:
+          GITHUB_CONTEXT_JSON: ${{ toJSON(github) }}
+        run: |
+          echo "GitHub Context:"
+          echo "$GITHUB_CONTEXT_JSON"
