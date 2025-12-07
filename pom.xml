@@ -12,15 +12,11 @@
     <grpc.groupId>io.${grpc}</grpc.groupId>
   </properties>
 
-  <dependencyManagement>
-    <dependencies>
-
+  <dependencies>
         <dependency>
             <groupId>${grpc.groupId}</groupId>
             <artifactId>grpc-netty</artifactId>
             <version>1.76.2</version>
         </dependency>
-
     </dependencies>
-  </dependencyManagement>
 </project>
