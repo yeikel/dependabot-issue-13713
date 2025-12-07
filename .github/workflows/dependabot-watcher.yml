@@ -6,12 +6,19 @@ on:
     types:
       - completed
 jobs:
-  trigger-on-dependabot-update:
+  trigger-on-failure-dependabot-update:
     runs-on: ubuntu-latest
+    if: ${{ github.event.workflow_run.conclusion == 'failure' }}
     steps:
-      - name: Dump GitHub Context
-        env:
-          GITHUB_CONTEXT_JSON: ${{ toJSON(github) }}
+      - name: Send alert
         run: |
-          echo "GitHub Context:"
-          echo "$GITHUB_CONTEXT_JSON"
+          echo "Dependabot update workflow has failed. Please check the workflow run for details."
+          
+
+  trigger-on-sucess-dependabot-update:
+    runs-on: ubuntu-latest
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    steps:
+      - name: Send alert
+        run: |
+          echo "Dependabot update workflow completed successfully..."
