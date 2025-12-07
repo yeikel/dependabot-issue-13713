@@ -1,5 +1,5 @@
 name: Dependabot Watcher
-on: [push]
+on: workflow_run
 jobs:
   trigger-on-dependabot-update:
     runs-on: ubuntu-latest
