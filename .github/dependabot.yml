@@ -6,12 +6,4 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
-    ignore:
-      - dependency-name: '*'
-        update-types: ['version-update:semver-major', 'version-update:semver-minor']
-      - dependency-name: 'org.wildfly.clustering:*'
-      - dependency-name: 'org.elasticsearch.client:*'
-      - dependency-name: 'org.apache.lucene:*'
-      - dependency-name: 'com.carrotsearch:hppc'
-      - dependency-name: 'org.apache.avro:avro'
     open-pull-requests-limit: 10000
