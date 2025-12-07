@@ -1,5 +1,10 @@
 name: Dependabot Watcher
-on: workflow_run
+on:
+  workflow_run:
+    workflows:
+      - Dependabot Updates
+    types:
+      - completed
 jobs:
   trigger-on-dependabot-update:
     runs-on: ubuntu-latest
